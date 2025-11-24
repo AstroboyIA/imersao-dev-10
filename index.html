@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Linguagens de Programação</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Linguagens de Programação Populares</h1>
+        <button id="theme-toggle-button" class="theme-toggle-button">🌙</button>
+        <div class="search-container">
+            <input type="search" id="search-box" placeholder="Buscar uma linguagem...">
+            <button id="search-button">Buscar</button>
+        </div>
+    </header>
+
+    <main>
+        <p>Esta é uma lista com algumas das linguagens de programação mais populares no mundo do desenvolvimento de software.</p>
+        
+        <ul class="language-list">
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Ícone do Python" class="language-icon">
+                <div class="language-details">
+                    <h2>Python</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Relativamente fácil.</p>
+                    <p><strong>Uso:</strong> Popular entre iniciantes e amplamente utilizada por profissionais experientes em áreas como automação, ciência de dados e desenvolvimento web.</p>
+                    <p>Conhecida por sua sintaxe simples e legível. Muito usada em ciência de dados, inteligência artificial e desenvolvimento web.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Instagram, Spotify, Netflix, Google, Dropbox, TensorFlow, PyTorch.</p>
+                    <a href="https://www.python.org/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="Ícone do JavaScript" class="language-icon">
+                <div class="language-details">
+                    <h2>JavaScript</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Básico para começar, mas avançado para dominar.</p>
+                    <p><strong>Uso:</strong> Essencial para todos os níveis de desenvolvedores web, desde iniciantes que manipulam o DOM até especialistas que constroem aplicações complexas.</p>
+                    <p>A linguagem da web. Essencial para criar interatividade em sites e aplicações web. Também pode ser usada no backend com Node.js.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Facebook, Google (Chrome), Netflix, Uber, PayPal, VS Code, React, Angular, Vue.js.</p>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Ícone do Java" class="language-icon">
+                <div class="language-details">
+                    <h2>Java</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Intermediário.</p>
+                    <p><strong>Uso:</strong> Utilizada principalmente por desenvolvedores experientes em ambientes corporativos e para o desenvolvimento de aplicações Android de grande escala.</p>
+                    <p>Robusta, segura e multiplataforma. Amplamente utilizada em sistemas corporativos, aplicativos Android e sistemas de grande escala.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Android OS, Minecraft, Twitter (partes), LinkedIn, sistemas bancários, Apache Hadoop.</p>
+                    <a href="https://www.java.com/pt-BR/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="Ícone do C#" class="language-icon">
+                <div class="language-details">
+                    <h2>C# (C Sharp)</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Intermediário.</p>
+                    <p><strong>Uso:</strong> Popular entre desenvolvedores de jogos (com a engine Unity) e profissionais que trabalham no ecossistema Microsoft (.NET).</p>
+                    <p>Criada pela Microsoft, é a principal linguagem da plataforma .NET. Usada para desenvolver aplicações Windows, jogos com Unity e serviços web.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Jogos (Unity), aplicações Windows (WPF, WinForms), ASP.NET (web apps), Microsoft Azure.</p>
+                    <a href="https://learn.microsoft.com/pt-br/dotnet/csharp/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" alt="Ícone do Go" class="language-icon">
+                <div class="language-details">
+                    <h2>Go (Golang)</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Relativamente fácil.</p>
+                    <p><strong>Uso:</strong> Adotada por desenvolvedores de todos os níveis que valorizam simplicidade e performance, especialmente em sistemas de backend e infraestrutura.</p>
+                    <p>Desenvolvida pelo Google, é focada em performance e concorrência. Ideal para microserviços e ferramentas de infraestrutura.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Docker, Kubernetes, Google (muitos serviços internos), Dropbox, SoundCloud, Twitch.</p>
+                    <a href="https://go.dev/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="Ícone do Rust" class="language-icon">
+                <div class="language-details">
+                    <h2>Rust</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Muito difícil.</p>
+                    <p><strong>Uso:</strong> Utilizada por desenvolvedores experientes que precisam de controle de baixo nível, segurança de memória e alta performance, especialmente em sistemas críticos.</p>
+                    <p>Focada em segurança de memória e performance. É uma ótima escolha para sistemas de baixo nível onde a segurança é crítica.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Firefox (partes), Dropbox, Cloudflare, Discord, sistemas operacionais (Redox OS), WebAssembly.</p>
+                    <a href="https://www.rust-lang.org/pt-BR" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" alt="Ícone do C++" class="language-icon">
+                <div class="language-details">
+                    <h2>C++</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Muito difícil.</p>
+                    <p><strong>Uso:</strong> Predominantemente utilizada por desenvolvedores experientes em áreas que exigem performance máxima, como motores de jogos, sistemas embarcados e computação de alta performance.</p>
+                    <p>Uma extensão da linguagem C, é poderosa e performática. Usada em jogos de alta performance (game engines), softwares de sistema e aplicações que exigem muito do hardware.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Sistemas Operacionais (Windows, Linux), Navegadores (Chrome, Firefox), Jogos (Unreal Engine, CryEngine), Adobe Photoshop.</p>
+                    <a href="https://isocpp.org/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="Ícone do TypeScript" class="language-icon">
+                <div class="language-details">
+                    <h2>TypeScript</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Intermediário.</p>
+                    <p><strong>Uso:</strong> Amplamente utilizada por desenvolvedores JavaScript que buscam mais robustez e escalabilidade em projetos grandes. Requer conhecimento prévio de JavaScript.</p>
+                    <p>Um superset do JavaScript que adiciona tipagem estática opcional. Melhora a manutenibilidade de grandes projetos e é muito popular com frameworks como Angular e React.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Angular, VS Code, Slack (desktop app), Asana, muitos projetos JavaScript em larga escala.</p>
+                    <a href="https://www.typescriptlang.org/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" alt="Ícone do PHP" class="language-icon">
+                <div class="language-details">
+                    <h2>PHP</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Básico para começar.</p>
+                    <p><strong>Uso:</strong> Comum entre iniciantes no desenvolvimento web, mas também é a base de sistemas complexos (como o WordPress) mantidos por desenvolvedores experientes.</p>
+                    <p>Uma linguagem de script do lado do servidor muito popular para desenvolvimento web. É a base de sistemas de gerenciamento de conteúdo como o WordPress.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> WordPress, Facebook (partes antigas), Wikipedia, Laravel, Symfony, Mailchimp.</p>
+                    <a href="https://www.php.net/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" alt="Ícone do Swift" class="language-icon">
+                <div class="language-details">
+                    <h2>Swift</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Intermediário.</p>
+                    <p><strong>Uso:</strong> Essencial para desenvolvedores focados no ecossistema da Apple. Embora moderna, requer conhecimento específico da plataforma.</p>
+                    <p>Criada pela Apple para desenvolver aplicativos para iOS, macOS, watchOS e tvOS. É moderna, segura e rápida.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Aplicativos iOS (quase todos), macOS, watchOS, tvOS, Uber, Airbnb.</p>
+                    <a href="https://www.apple.com/br/swift/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" alt="Ícone do Kotlin" class="language-icon">
+                <div class="language-details">
+                    <h2>Kotlin</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Intermediário.</p>
+                    <p><strong>Uso:</strong> A linguagem preferida para o desenvolvimento Android moderno. Atrai tanto iniciantes quanto desenvolvedores Java experientes que buscam uma sintaxe mais concisa.</p>
+                    <p>Linguagem moderna e pragmática, oficialmente suportada pelo Google para o desenvolvimento de aplicativos Android. É totalmente interoperável com Java.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Aplicativos Android (oficialmente suportado), Spring Boot, Gradle, JetBrains IDEs, Pinterest.</p>
+                    <a href="https://kotlinlang.org/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+            <li class="language-item">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" alt="Ícone do SQL" class="language-icon">
+                <div class="language-details">
+                    <h2>SQL</h2>
+                    <p><strong>Nível de Dificuldade:</strong> Básico para consultas simples, avançado para otimização e modelagem.</p>
+                    <p><strong>Uso:</strong> Fundamental para qualquer profissional que trabalha com dados, desde analistas de dados iniciantes até arquitetos de software experientes.</p>
+                    <p>Linguagem de consulta estruturada, essencial para gerenciar e consultar dados em bancos de dados relacionais. Não é uma linguagem de propósito geral, mas é fundamental no desenvolvimento.</p>
+                    <p class="language-usage"><strong>Usada em:</strong> Praticamente todos os sistemas com banco de dados relacional (MySQL, PostgreSQL, Oracle, SQL Server), como Facebook, Netflix, bancos.</p>
+                    <a href="https://www.w3schools.com/sql/" target="_blank" rel="noopener noreferrer" class="learn-more-link">Saiba mais &rarr;</a>
+                </div>
+            </li>
+        </ul>
+    </main>
+
+    <button id="back-to-top-btn" title="Voltar ao topo">&uarr;</button>
+
+    <footer>
+        <div class="footer-socials">
+            <a href="https://github.com/AstroboyIA/" target="_blank" rel="noopener noreferrer" title="GitHub">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" class="social-icon">
+            </a>
+            <a href="https://www.linkedin.com/in/walisson-paulo/" target="_blank" rel="noopener noreferrer" title="LinkedIn">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-plain.svg" alt="LinkedIn" class="social-icon">
+            </a>
+        </div>
+        <p>Desenvolvido por Walisson Paulo &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
